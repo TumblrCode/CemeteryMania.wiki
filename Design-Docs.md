@@ -24,12 +24,14 @@ Since this is a game we'll want people to play long-term, there isn't a final "g
 Gotta keep things spontaneous. Random events can be good or bad.
 
 Good:
+
 * War
 * Plague
 * Presidential Assassination
 * Celebrity deaths (As long as we're going for offensive, we could make these not random, but corresponding to actual celebrity deaths. In this way, we can classically condition people to get online when Kim Kardashian dies. I am 100% behind the idea of profiting off of that.)
 
 Bad:
+
 * Vandalism, because kids are dicks
 * The undead rising to eat your cryptkeeper, break things and dance
 * Westboro Baptist protests occasionally at soldier funerals. Your cryptkeeper is a grizzled old man living off of social security, and could probably be convinced to kill them for the right price.
