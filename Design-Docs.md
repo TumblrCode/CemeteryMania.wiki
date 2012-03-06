@@ -2,7 +2,7 @@ Currently, this is just a list of brainstorms, separated by type of player inter
 
 Since this is a game we'll want people to play long-term, there isn't a final "goal", just a series of progressively larger accomplishments. Keeping this in mind, everything the the player can do has to have something that can follow it.
 
-# Shit You Can Do (Or, "Ways to Make Money)
+### Shit You Can Do (Or, "Ways to Make Money)
 
 - Burials - People die all the time, you bury them. Simple gravestones and a plot take up one grid square.
 - Cremations - Gets rid of bodies faster, but due to cost of cleanup and lack of arrangements, there's not as much money to be made here. The advantage is that cremations don't take up any more land than is required to own an oven.
@@ -10,7 +10,7 @@ Since this is a game we'll want people to play long-term, there isn't a final "g
 - Tours - There are all kinds of freaks that would be interested in a cemetery tour, so let's give it to them.
 - Assassins? - This isn't fleshed out, but there should be a way similar to this to increase body count.
 
-# Shit You Can Buy (with in-game money, earned through normal play or, if you're sad, Facebook credits)
+### Shit You Can Buy (with in-game money, earned through normal play or, if you're sad, Facebook credits)
 
 - Upgrades are the main big one - you can customize your graveyard, but at a price.
 * Gravestones, from shitty to fancy to exorbitant
@@ -20,7 +20,7 @@ Since this is a game we'll want people to play long-term, there isn't a final "g
 * Cryptkeepers - can patrol the graveyard, repairing things. Scares prevents vandalism, provides food for the undead.
 * Different fence/gate styles
 
-# Random Events
+### Random Events
 Gotta keep things spontaneous. Random events can be good or bad.
 
 Good:
