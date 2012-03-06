@@ -4,9 +4,31 @@ This page contains information pertaining to the technologies in use with the Ce
 
 ## Event Processor
 
+Will handle all packets coming in from players. Has stored collections of Opcodes and actions, and validates anything the client sends, and fires off the correct events
+
 ## Cache
 
+### Stuff to cache
+
+* Quest data
+* NPC data
+* Item Data
+* Conversations and responses 
+* Any static data about the world
+* Opcodes for event processor
+* Zombie survival pack
+* Bacon
+* Steak
+
+### Stuff not to cache
+
+* Anything the player can modify
+* Dirty laundry
+* Vegetables
+
 ## Database
+
+Stuff gets stored here. Database access should not be wasteful.
 
 
 # Software Stack
