@@ -2,7 +2,7 @@ Currently, this is just a list of brainstorms, separated by type of player inter
 
 Since this is a game we'll want people to play long-term, there isn't a final "goal", just a series of progressively larger accomplishments. Keeping this in mind, everything the the player can do has to have something that can follow it.
 
-### Shit You Can Do (Or, "Ways to Make Money)
+### Shit You Can Do (Or, "Ways to Make Money")
 
 - Burials - People die all the time, you bury them. Simple gravestones and a plot take up one grid square.
 - Cremations - Gets rid of bodies faster, but due to cost of cleanup and lack of arrangements, there's not as much money to be made here. The advantage is that cremations don't take up any more land than is required to own an oven.
