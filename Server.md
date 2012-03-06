@@ -44,5 +44,6 @@ Based on JSON to be flexible and extendable. THe most basic packet consists of a
 ## Node.js http://nodejs.org/ => 0.6.12
 * Express.js http://expressjs.com => npm latest
 * node_redis https://github.com/mranney/node_redis => npm latest
+* socket.io http://socket.io/#home => npm latest
 
 ## Redis http://redis.io/ => 2.4.8
