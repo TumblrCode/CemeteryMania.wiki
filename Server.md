@@ -30,6 +30,14 @@ Will handle all packets coming in from players. Has stored collections of Opcode
 
 Stuff gets stored here. Database access should not be wasteful.
 
+# Packet Structure
+
+Based on JSON to be flexible and extendable. THe most basic packet consists of an OpCode and an Action
+
+`{  
+    "opcode": 000,  
+    "action": "load"  
+}`
 
 # Software Stack
 
