@@ -76,10 +76,3 @@
 		Profit: 40 BB
 		Time: 2 Minutes
 		Description: The crazy one just down the street, yeah, it's her.
-
-	
-	(2.2.7) nigger
-                Initial Cost: 300 BB
-                Profit: 50 BB
-                Time: 3 Minutes
-                Description: A black gentleman. 
